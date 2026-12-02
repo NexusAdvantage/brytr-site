@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { images } from "@/content/images";
+import { wide as wideFrame } from "@/content/wide-photos";
 
 /* PHOTOGRAPH SECTIONS.
  *
@@ -63,8 +64,10 @@ export function PhotoBand({
   wide?: boolean;
   ground?: "raise" | "primary" | "muted";
 }) {
-  const s = slot(photo);
-  if (!s) return null;
+  const found = slot(photo);
+  if (!found) return null;
+  /* A band is always wide, so a portrait source swaps for its landscape twin. See content/wide-photos.ts. */
+  const s = wideFrame(found.src, found.alt);
   const bg = ground === "muted" ? "bg-muted" : ground === "primary" ? "bg-primary" : "bg-raise";
   return (
     <section className={`section ${bg}`}>
