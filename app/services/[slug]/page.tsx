@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { services, serviceBySlug } from "@/content/services";
 import { images } from "@/content/images";
 import { pick } from "@/content/photo-sets";
+import { wide } from "@/content/wide-photos";
 import { detailFor } from "@/content/service-detail";
 import { systemBySlug } from "@/content/systems";
 import { serviceFaqsFor } from "@/content/faqs";
@@ -270,7 +271,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           {quoteShot?.src && (
             <figure className="mt-10 overflow-hidden rounded-lg bg-card shadow-[var(--shadow-lg)] ring-1 ring-border">
               <div className="photo-frame relative aspect-21/9">
-                <Image src={quoteShot.src} alt={quoteShot.alt} fill sizes="96vw" className="object-cover" />
+                <Image {...wide(quoteShot.src, quoteShot.alt)} fill sizes="96vw" className="object-cover" />
               </div>
             </figure>
           )}
