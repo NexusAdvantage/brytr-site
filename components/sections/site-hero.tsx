@@ -4,6 +4,7 @@ import { site } from "@/content/site";
 import { reviewProof } from "@/content/reviews";
 import { googleLogo } from "@/content/badges";
 import { QuoteForm } from "@/components/ui/bits";
+import { wide } from "@/content/wide-photos";
 
 /* THE HERO. ONE COMPONENT, EVERY PAGE.
  *
@@ -61,6 +62,8 @@ export function SiteHero({
   /* Rendered above the h1 on interior pages; the home page passes nothing. */
   breadcrumb?: React.ReactNode;
 }) {
+  const heroSrc = photo ?? FALLBACK_HERO;
+  const wideHero = wide(heroSrc, photoAlt);
   return (
     /* 7.25rem is the chrome above it: the amber announcement strip (40px) and the sticky header
      * (h-19, 76px). `svh` not `vh`, because on mobile browsers `vh` excludes the collapsing address
@@ -68,15 +71,42 @@ export function SiteHero({
      * min-height not height, so a short laptop grows instead of clipping the form. */
     <section className="bg-primary lg:flex lg:min-h-[calc(100svh-7.25rem)] lg:flex-col">
       <div className="relative isolate flex overflow-hidden lg:flex-1">
-        <Image
-          src={photo ?? FALLBACK_HERO}
-          alt={photoAlt}
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover"
-          style={{ objectPosition }}
-        />
+        {/* Desktop draws this slot at about 1440 x 702, so a portrait or undersized source is
+          * cropped to a strip and stretched: the blur the client saw. From lg up the slot gets a
+          * landscape frame of the same subject (content/wide-photos.ts). Below lg the slot is tall
+          * rather than wide, so the original frame stays there, where it fits. */}
+        {wideHero.src !== heroSrc ? (
+          <>
+            <Image
+              src={heroSrc}
+              alt={photoAlt}
+              fill
+              priority
+              sizes="(min-width: 1024px) 1px, 100vw"
+              className="object-cover lg:hidden"
+              style={{ objectPosition }}
+            />
+            <Image
+              src={wideHero.src}
+              alt={wideHero.alt}
+              fill
+              priority
+              sizes="(min-width: 1024px) 100vw, 1px"
+              className="hidden object-cover lg:block"
+              style={{ objectPosition }}
+            />
+          </>
+        ) : (
+          <Image
+            src={heroSrc}
+            alt={photoAlt}
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover"
+            style={{ objectPosition }}
+          />
+        )}
         <div className="hero-scrim absolute inset-0" aria-hidden />
 
         <div className="shell relative grid w-full items-center gap-12 py-16 lg:grid-cols-[1fr_27rem] lg:gap-16 lg:py-20">
