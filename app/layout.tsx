@@ -154,8 +154,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <MetaPixel />
         <FirstTouchAttribution />
         <GoogleTag />
-        {/* Client review mode. Renders nothing unless the browser opened ?review=brytr-zac-review. */}
-        <ReviewMode />
+        {/* Client review mode, preview deploys only. Never rendered on a production build, and it
+            only turns on for a browser that opened ?review=brytr-review. */}
+        {process.env.VERCEL_ENV !== "production" && <ReviewMode />}
       </body>
     </html>
   );

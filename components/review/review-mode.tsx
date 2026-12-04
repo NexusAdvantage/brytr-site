@@ -4,16 +4,21 @@ import { useEffect, useRef, useState } from "react"
 
 /* CLIENT REVIEW MODE. Same tool as the Second Hope review link.
  *
- * Opening any page with ?review=brytr-zac-review turns it on for that browser: the reviewer
+ * Opening any page with ?review=brytr-review turns it on for that browser: the reviewer
  * clicks any words to retype them, or leaves a note on anything. Every change saves straight to
  * the site_review_edits table (Supabase project nexus-client-portal) through the review_save
  * function, under site "brytr", so a review can run over many days and devices. Nothing on the
  * live site changes for anyone else. ?review=off turns it back off.
  *
+ * It lives on the client-review branch and its Vercel preview only. The root layout skips it
+ * when VERCEL_ENV is production, and it also refuses to start on the live hostnames below, so
+ * it can never show on brytrco.com even if this branch is merged or promoted by mistake.
+ *
  * The key below is the project's publishable key. The functions it can call check the token
  * against site_review_tokens and only ever touch review rows, so it is safe in the bundle. */
 
-const TOKEN = "brytr-zac-review"
+const TOKEN = "brytr-review"
+const LIVE_HOSTS = ["brytrco.com", "www.brytrco.com", "brytr-site.vercel.app"]
 const FLAG = "brytrReview"
 const NAME = "brytrReviewName"
 const PENDING = "brytrReviewPending"
@@ -100,6 +105,7 @@ export function ReviewMode() {
   // Turn on from the link, remember it for this browser, and load earlier changes from any
   // device so he can see where he left off.
   useEffect(() => {
+    if (LIVE_HOSTS.includes(window.location.hostname)) return
     const q = new URLSearchParams(window.location.search).get("review")
     if (q === TOKEN) write(FLAG, true)
     if (q === "off") write(FLAG, false)
