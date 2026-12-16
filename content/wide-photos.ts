@@ -110,3 +110,31 @@ const MAP: Record<string, Wide> = {
 export function wide(src: string, alt: string): Wide {
   return MAP[src] ?? { src, alt };
 }
+
+/* CAPTIONS FOLLOW THE PHOTOGRAPH, 16 Dec 2026. A band swaps its source here but its caption came
+ * from the page, so a swapped band could caption a pool and pergola under a covered patio. When a
+ * swap happens the band now takes the caption written for the frame it actually shows. Keyed by
+ * the substitute, so every swap above needs a row here; scripts would not catch a missing one,
+ * the band just falls back to the page's caption. */
+const SUB_CAPTION: Record<string, string> = {
+  "/img/christmas-brick-two-storey.jpg": "Red and green on the roofline with the landscape lighting joining in on the same scene.",
+  "/img/christmas-red-green-gables.jpg": "Red and green alternating along every gable. Nothing was hung for this and nothing comes down in January.",
+  "/img/deck-ranch-warm.jpg": "A long ranch at night, warm white along the roofline and the deck and pergola at the far end on the same system.",
+  "/img/gameday-ranch-wide.jpg": "Red, white and blue along a long ranch roofline, every zone set from the same app.",
+  "/img/gameday-red-blue-gables.jpg": "One gable red, the next blue, eaves left white. Two team colors held apart because they are on separate zones.",
+  "/img/home-brick-gables-gold.jpg": "A complicated roof: more gables means more corners, and corners are where installs fail.",
+  "/img/home-porch-flag.jpg": "Warm white at blue hour with downlights over the porch. No occasion, just the everyday setting.",
+  "/img/home-prairie-twilight.jpg": "Civil twilight, which is the twenty minutes this product looks best.",
+  "/img/install-day-pavilion.jpg": "Mid-install on a poolside pavilion. Anything with a structure to fasten to at both ends will take a run.",
+  "/img/patio-covered-warm.jpg": "A warm run along the underside of a covered patio beam, over the table where the evening actually happens.",
+  "/img/seq-gameday.jpg": "Scarlet across the whole elevation with white held at the peaks, so the roof still reads as a roof.",
+  "/img/seq-red-green.jpg": "Red and green alternating along the roofline. Same fixtures as every other night, one setting changed.",
+  "/img/winter-gradient-snow.jpg": "A gradient run across a single roofline in snow. Every point is addressed separately, so the run can fade rather than step.",
+  "/img/winter-snow-dusk.jpg": "February, snow on the drive, lights on. Nobody went up a ladder to make this happen.",
+};
+
+/** The caption a wide slot should show: the page's own unless the source was swapped. */
+export function wideCaption(src: string, caption: string): string {
+  const sub = MAP[src];
+  return sub ? SUB_CAPTION[sub.src] ?? caption : caption;
+}

@@ -468,7 +468,9 @@ export function PageCta({
     </>
   );
 
-  const readNext = (
+  /* EMPTY ON PAGES THAT OMIT /how-it-works (city pages, 16 Dec 2026): with /compare hidden there was
+   * nothing left to list and the line rendered as "Read .". No links, no line. */
+  const readNext = nextLinks.length === 0 ? null : (
     <p className="text-sm leading-relaxed text-muted-foreground">
       Not ready for a visit? Read{" "}
       {nextLinks.map((l, i) => (
@@ -521,7 +523,7 @@ export function PageCta({
         <div className="shell grid items-center gap-10 lg:grid-cols-[1fr_26rem] lg:gap-14">
           <div>
             {head}
-            <div className="mt-9 border-t border-border pt-7">{readNext}</div>
+            {readNext && <div className="mt-9 border-t border-border pt-7">{readNext}</div>}
 
             {/* A PHOTOGRAPH, FOR THE SAME REASON THE HOME CLOSER HAS ONE.
               *
@@ -588,7 +590,7 @@ export function PageCta({
               </dl>
             )}
           </div>
-          <div className="mt-7">{readNext}</div>
+          {readNext && <div className="mt-7">{readNext}</div>}
         </div>
         <QuoteForm variant="full" city={city} />
       </div>

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { images } from "@/content/images";
-import { wide as wideFrame } from "@/content/wide-photos";
+import { wide as wideFrame, wideCaption } from "@/content/wide-photos";
 
 /* PHOTOGRAPH SECTIONS.
  *
@@ -78,7 +78,7 @@ export function PhotoBand({
             <Image src={s.src} alt={s.alt} fill sizes="(min-width: 1440px) 1376px, 100vw" className="object-cover" />
           </div>
           <figcaption className="border-t border-on-dark/12 px-6 py-4 text-sm leading-relaxed text-on-dark-muted">
-            {caption}
+            {wideCaption(found.src, caption)}
           </figcaption>
         </figure>
       </div>
