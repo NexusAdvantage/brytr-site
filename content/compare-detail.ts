@@ -56,31 +56,31 @@ export const compareDetail: Record<string, CompareDetail> = {
   },
 
   "haven-vs-govee": {
-    photo: "/img/g-pool-red.jpg",
-    photoAlt: "An Omaha home and pool deck lit red at dusk",
+    photo: "/img/seq-gameday.jpg",
+    photoAlt: "A brick and cedar Omaha ranch washed red across the whole elevation with white left at the roof peaks",
     objectPosition: "50% 45%",
     alsoSee: ["haven-vs-jellyfish-lighting", "jellyfish-vs-gemstone-lights"],
   },
 
   "haven-vs-minleon-rainmin": {
-    photo: "/img/scene-game-day.jpg",
-    photoAlt: "An Omaha ranch home with its roofline in red over white for game day",
+    photo: "/img/scene-red-blue-halves.jpg",
+    photoAlt: "An Omaha two-story with the left half of the elevation in red and the right half in blue",
     objectPosition: "50% 48%",
     alsoSee: ["haven-vs-oelo", "haven-vs-everlights"],
   },
 
 
   "haven-vs-everlights": {
-    photo: "/img/scene-green.jpg",
-    photoAlt: "An Omaha ranch home with its roofline in green for St. Patrick's Day",
+    photo: "/img/christmas-red-green-gables.jpg",
+    photoAlt: "Alternating red and green along every gable and eave of a brick Omaha home",
     objectPosition: "50% 50%",
     alsoSee: ["haven-vs-trimlight", "haven-vs-gemstone-lights"],
   },
 
   "jellyfish-vs-gemstone-lights": {
-    photo: "/img/g-ranch-blue-white.jpg",
+    photo: "/img/scene-white-red-entry.jpg",
     photoAlt:
-      "A long Omaha ranch elevation lit blue and white with landscape uplighting",
+      "A wide Omaha ranch in cool white with only the entry alcove washed red",
     objectPosition: "50% 45%",
     alsoSee: ["haven-vs-jellyfish-lighting", "haven-vs-gemstone-lights"],
   },

@@ -89,7 +89,7 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
       />
 
       <PageHero
-        photo={pic?.photo ?? "/img/hero-bg.jpg"}
+        photo={pic?.photo ?? "/img/home-wide-ranch.jpg"}
         photoAlt={pic?.photoAlt ?? "A finished Brytr install in the Omaha metro at night"}
         objectPosition={pic?.objectPosition ?? "50% 50%"}
         h1={p.h1}

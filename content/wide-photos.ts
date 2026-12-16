@@ -20,6 +20,14 @@
 type Wide = { src: string; alt: string };
 
 const MAP: Record<string, Wide> = {
+  "/img/gameday-red-white-split.jpg": {
+    src: "/img/gameday-red-blue-gables.jpg",
+    alt: "A brick Omaha two-story with one gable in red, another in blue and white along the eaves",
+  },
+  "/img/christmas-green-red.jpg": {
+    src: "/img/christmas-red-green-gables.jpg",
+    alt: "Alternating red and green along every gable and eave of a brick Omaha home",
+  },
   "/img/crew-portrait.jpg": {
     src: "/img/install-day-pavilion.jpg",
     alt: "A ladder against a poolside pavilion at an Omaha home at dusk, the run being fixed along the beam",
@@ -57,8 +65,8 @@ const MAP: Record<string, Wide> = {
     alt: "A brick and cedar Omaha ranch with the roofline alternating red and green",
   },
   "/img/halloween-orange-purple.jpg": {
-    src: "/img/scene-halloween.jpg",
-    alt: "An Omaha home washed violet for Halloween with pumpkins on the steps",
+    src: "/img/winter-gradient-snow.jpg",
+    alt: "An Omaha ranch in snow with the roofline running through a gradient of colors under a moon",
   },
   "/img/fourth-rake-lines.jpg": {
     src: "/img/gameday-ranch-wide.jpg",
@@ -72,33 +80,21 @@ const MAP: Record<string, Wide> = {
     src: "/img/winter-snow-dusk.jpg",
     alt: "A modern Omaha home at dusk above a snow-covered driveway with a warm run along the roofline",
   },
-  "/img/g-pool-firebowl.jpg": {
-    src: "/img/patio-pergola.jpg",
-    alt: "A pool deck, seat wall and pergola at an Omaha home at dusk, the wall caps and pergola beam lit warm and two fire bowls going",
-  },
   "/img/hardscape-seatwall.jpg": {
-    src: "/img/patio-pergola.jpg",
-    alt: "A pool deck, seat wall and pergola at an Omaha home at dusk, the wall caps and pergola beam lit warm and two fire bowls going",
-  },
-  "/img/hardscape.jpg": {
-    src: "/img/patio-pergola.jpg",
-    alt: "A pool deck, seat wall and pergola at an Omaha home at dusk, the wall caps and pergola beam lit warm and two fire bowls going",
-  },
-  "/img/g-pool-pergola.jpg": {
-    src: "/img/deck-ranch-warm.jpg",
-    alt: "A long Omaha ranch at night with warm white along the roofline and a lit deck and pergola at one end",
+    src: "/img/patio-covered-warm.jpg",
+    alt: "A covered patio at an Omaha home at night, a warm white run along the underside of the beam over a dining table and seating",
   },
   "/img/patio-timber-stone.jpg": {
     src: "/img/deck-ranch-warm.jpg",
     alt: "A long Omaha ranch at night with warm white along the roofline and a lit deck and pergola at one end",
   },
   "/img/pool-pergola-dusk.jpg": {
-    src: "/img/scene-warm-white.jpg",
-    alt: "An Omaha home, pergola and pool deck on everyday warm white at dusk",
+    src: "/img/patio-covered-warm.jpg",
+    alt: "A covered patio at an Omaha home at night, a warm white run along the underside of the beam over a dining table and seating",
   },
   "/img/pool-rear-warm.jpg": {
-    src: "/img/scene-warm-white.jpg",
-    alt: "An Omaha home, pergola and pool deck on everyday warm white at dusk",
+    src: "/img/patio-covered-warm.jpg",
+    alt: "A covered patio at an Omaha home at night, a warm white run along the underside of the beam over a dining table and seating",
   },
   "/img/home-shake-brick-dusk.jpg": {
     src: "/img/home-porch-flag.jpg",

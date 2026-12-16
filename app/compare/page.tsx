@@ -164,8 +164,8 @@ export default function CompareHub() {
       />
 
       <PageHero
-        photo="/img/g-pool-blue.jpg"
-        photoAlt="An Omaha home, pergola and pool deck lit blue at dusk"
+        photo="/img/patio-rear-colour.jpg"
+        photoAlt="The back of an Omaha home at dusk with the roofline in teal and the patio furniture below washed violet"
         objectPosition="50% 48%"
         h1="Permanent lighting brands in the Omaha market."
         lede="Brytr installs Jellyfish and Haven. Homeowners ask us about the other names they come across, so here is a plain description of each one. No scores and no rankings, just what each brand is and how it is sold."

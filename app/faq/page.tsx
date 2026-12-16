@@ -178,8 +178,8 @@ export default function FaqPage() {
       <Jsonld data={faqSchema(all)} />
 
       <PageHero
-        photo="/img/g-pool-firebowl.jpg"
-        photoAlt="An Omaha back garden at night: a lit seat wall, a fire bowl on a pier, and the house roofline behind set to red"
+        photo="/img/home-stucco-stone.jpg"
+        photoAlt="A stucco and stone Omaha two-story lit warm along the rooflines with a green uplight in the bed below"
         objectPosition="50% 38%"
         h1="Everything people ask us."
         lede="In the words customers actually use, grouped by where in the decision they come up. The ones we get most are answered in the open, in one line each, so you do not have to click anything to find out what we will and will not tell you."

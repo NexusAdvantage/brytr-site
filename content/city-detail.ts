@@ -33,8 +33,8 @@ export const cityPhotos: Record<string, CityPhoto> = {
     objectPosition: "50% 50%",
   },
   millard: {
-    photo: "/img/g-ranch-blue.jpg",
-    photoAlt: "An Omaha ranch home in blue with a lit rock garden",
+    photo: "/img/home-modern-stone.jpg",
+    photoAlt: "A modern stone and stucco Omaha two-story with warm downlights along the flat roof edges",
     objectPosition: "50% 48%",
   },
   papillion: {
@@ -53,8 +53,8 @@ export const cityPhotos: Record<string, CityPhoto> = {
     objectPosition: "50% 50%",
   },
   gretna: {
-    photo: "/img/scene-green.jpg",
-    photoAlt: "An Omaha ranch home with its roofline in green",
+    photo: "/img/scene-amber-cyan.jpg",
+    photoAlt: "A brick Omaha home with the gable run in amber and the lower run in cyan",
     objectPosition: "50% 50%",
   },
   bennington: {
@@ -64,26 +64,26 @@ export const cityPhotos: Record<string, CityPhoto> = {
     objectPosition: "50% 55%",
   },
   waterloo: {
-    photo: "/img/g-twilight-yard.jpg",
-    photoAlt: "An Omaha home at twilight with its lighting just switched on",
+    photo: "/img/patio-rear-colour.jpg",
+    photoAlt: "The back of an Omaha home at dusk with the roofline in teal and the patio furniture below washed violet",
     objectPosition: "40% 60%",
   },
   springfield: {
-    photo: "/img/scene-warm-white.jpg",
-    photoAlt: "An Omaha home, pergola and pool deck on warm white at dusk",
+    photo: "/img/seq-security.jpg",
+    photoAlt: "A brick and cedar Omaha ranch at dusk with the run dimmed to a low warm white, enough to read the driveway by",
     objectPosition: "50% 55%",
   },
   blair: {
-    photo: "/img/hardscape.jpg",
+    photo: "/img/christmas-board-batten.jpg",
     photoAlt:
-      "Hardscape lighting washing a limestone retaining wall and pool deck at an Omaha home",
+      "Red and green points along the gables and porch of a dark board-and-batten Omaha home",
     objectPosition: "50% 50%",
   },
 
   /* over the river */
   "council-bluffs": {
-    photo: "/img/g-pool-blue.jpg",
-    photoAlt: "An Omaha home, pergola and pool deck lit blue at dusk",
+    photo: "/img/scene-white-red-entry.jpg",
+    photoAlt: "A wide Omaha ranch in cool white with only the entry alcove washed red",
     objectPosition: "50% 48%",
   },
 
@@ -94,14 +94,14 @@ export const cityPhotos: Record<string, CityPhoto> = {
     objectPosition: "50% 55%",
   },
   fremont: {
-    photo: "/img/scene-husker-red.jpg",
-    photoAlt: "An Omaha ranch home with its roofline lit scarlet for a Nebraska game day",
+    photo: "/img/seq-gameday.jpg",
+    photoAlt: "A brick and cedar Omaha ranch washed red across the whole elevation with white left at the roof peaks",
     objectPosition: "50% 50%",
   },
   ashland: {
-    photo: "/img/g-pool-pergola.jpg",
+    photo: "/img/install-day-pavilion.jpg",
     photoAlt:
-      "A lit pergola over a pool patio at an Omaha home, the roofline and pergola fascia set to green",
+      "A ladder against a poolside pavilion at an Omaha home at dusk, the run being fixed along the beam",
     objectPosition: "50% 45%",
   },
   norfolk: {
@@ -110,13 +110,13 @@ export const cityPhotos: Record<string, CityPhoto> = {
     objectPosition: "50% 50%",
   },
   columbus: {
-    photo: "/img/g-pool-green.jpg",
-    photoAlt: "An Omaha home and pool deck lit green at dusk",
+    photo: "/img/winter-snow-dusk.jpg",
+    photoAlt: "A modern Omaha home at dusk above a snow-covered driveway with a warm run along the roofline",
     objectPosition: "50% 45%",
   },
   "grand-island": {
-    photo: "/img/g-pool-red.jpg",
-    photoAlt: "An Omaha home and pool deck lit red at dusk",
+    photo: "/img/home-stucco-stone.jpg",
+    photoAlt: "A stucco and stone Omaha two-story lit warm along the rooflines with a green uplight in the bed below",
     objectPosition: "50% 45%",
   },
 };

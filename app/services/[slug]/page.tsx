@@ -126,12 +126,12 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
    * photograph of its own yet, so it borrows the closest real thing and is on the shot
    * list. */
   const heroFallback: Record<string, string> = {
-    "commercial-outdoor-lighting": "/img/g-pool-blue.jpg",
-    "holiday-seasonal-scenes": "/img/scene-halloween.jpg",
-    "gameday-lighting": "/img/scene-husker-red.jpg",
+    "commercial-outdoor-lighting": "/img/home-modern-stone.jpg",
+    "holiday-seasonal-scenes": "/img/seq-red-green.jpg",
+    "gameday-lighting": "/img/seq-gameday.jpg",
   };
   const heroPhoto =
-    (s.photo && images[s.photo]?.src) || heroFallback[s.slug] || "/img/hero-bg.jpg";
+    (s.photo && images[s.photo]?.src) || heroFallback[s.slug] || "/img/home-wide-ranch.jpg";
 
   return (
     <Shell>

@@ -65,8 +65,8 @@ export default function RecentProjects() {
     <Shell>
       <Jsonld data={breadcrumb(trail)} />
       <PageHero
-        photo="/img/patio-pergola.jpg"
-        photoAlt="Lit pergola, pool deck and fire bowls at an Omaha home at dusk"
+        photo="/img/christmas-red-green-gables.jpg"
+        photoAlt="Alternating red and green along every gable and eave of a brick Omaha home"
         objectPosition="50% 52%"
         h1="Finished installs, published as we complete them."
         lede="Not renders and not stock houses. Brytr jobs around the Omaha metro, photographed on the properties with the systems running. Homeowner addresses stay private, so none of them are named."

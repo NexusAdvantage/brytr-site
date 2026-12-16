@@ -367,8 +367,8 @@ function ScenesFigure() {
 /* ── 9. GAMEDAY: Saturday and the rest of the week ── */
 function GamedayFigure() {
   const pair: [string, string, string, string][] = [
-    ["Saturday", "/img/scene-husker-red.jpg", "An Omaha ranch home with its roofline in scarlet for a Nebraska game day", "Scarlet, saved as its own scene"],
-    ["Sunday", "/img/scene-warm-white.jpg", "The same kind of Omaha elevation back on everyday warm white", "Back to warm white, on schedule"],
+    ["Saturday", "/img/seq-gameday.jpg", "A brick and cedar Omaha ranch washed red across the whole elevation for game day", "Scarlet, saved as its own scene"],
+    ["Sunday", "/img/seq-everyday.jpg", "The same ranch from the same spot, back on everyday warm white", "Back to warm white, on schedule"],
   ];
   return (
     <Frame

@@ -81,7 +81,7 @@ export function Breadcrumb({ trail, onDark = true }: { trail: { name: string; hr
  * nobody chose a photograph for — the whole point is that the shot is about that page's subject.
  */
 type HeroVariant = "photo" | "type";
-const FALLBACK_HERO = "/img/hero-bg.jpg";
+const FALLBACK_HERO = "/img/home-wide-ranch.jpg";
 
 export function PageHero({
   h1, lede, trail, variant = "photo", photo, photoAlt = "", objectPosition = "50% 50%",

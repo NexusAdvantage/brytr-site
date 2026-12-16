@@ -92,8 +92,8 @@ export default function AreasHub() {
       <Jsonld data={localBusiness()} />
 
       <PageHero
-        photo="/img/g-ranch-blue-white.jpg"
-        photoAlt="A long Omaha ranch elevation lit blue and white with landscape uplighting"
+        photo="/img/scene-red-blue-halves.jpg"
+        photoAlt="An Omaha two-story with the left half of the elevation in red and the right half in blue"
         objectPosition="50% 45%"
         h1="Every town we drive to, and how long it takes."
         lede="A service area is only worth publishing if it says what it actually commits us to. Every town here is inside about thirty-five minutes of the shop, which is what lets a service call in February be the same week rather than a project."

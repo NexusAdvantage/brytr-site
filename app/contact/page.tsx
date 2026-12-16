@@ -108,8 +108,8 @@ export default function Contact() {
          * decorations and all, and two adjacent pages opening on it reads as a stock
          * library of one. This is a back garden at twilight, which suits a page about
          * talking to a person better than a blue-lit facade does. */
-        photo="/img/g-twilight-yard.jpg"
-        photoAlt="An Omaha back garden at twilight: a hipped roofline picked out in pink, warm light in the windows, ferns and a big weeping evergreen in the foreground"
+        photo="/img/deck-ranch-warm.jpg"
+        photoAlt="A long Omaha ranch at night with warm white along the roofline and a lit deck and pergola at one end"
         objectPosition="34% 62%"
         h1="Talk to Zac or Sam."
         lede="Calls go to the two people who own the company, not to a call center and not to a lead service that resells your details. If we are on a roof, we ring you back."

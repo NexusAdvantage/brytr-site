@@ -66,9 +66,9 @@ export const systemDetail: Record<string, SystemDetail> = {
   },
 
   "haven-x-bistro-lights": {
-    photo: "/img/g-pool-pergola.jpg",
+    photo: "/img/patio-covered-warm.jpg",
     photoAlt:
-      "A lit pergola over a pool patio at an Omaha home, the roofline and pergola fascia set to green, with a fire bowl on a seat wall",
+      "A covered patio at an Omaha home at night, a warm white run along the underside of the beam over a dining table and seating",
     objectPosition: "50% 45%",
     position: "The overhead add-on. Permanent bistro runs for pergolas, patio covers and gazebos.",
     notFor: {
@@ -79,8 +79,8 @@ export const systemDetail: Record<string, SystemDetail> = {
   },
 
   "jellyfish-lighting": {
-    photo: "/img/g-pool-pink.jpg",
-    photoAlt: "An Omaha home and pool deck lit pink at dusk",
+    photo: "/img/winter-gradient-snow.jpg",
+    photoAlt: "An Omaha ranch in snow with the roofline running through a gradient of colors under a moon",
     objectPosition: "50% 45%",
     position:
       "One of the two roofline systems we install, measured, fitted and serviced by our own crew.",

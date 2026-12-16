@@ -61,11 +61,15 @@ export const images: Record<string, Slot> = {
    *
    * hero-warm-white.jpg is gone from the site entirely. See the note on the glow-filtered set
    * at galleryShots. */
-  heroWarm: { src: "/img/scene-warm-white.jpg",
-    alt: "An Omaha home, pergola and pool deck on everyday warm white at dusk",
+  /* 16 Dec 2026: the pool-deck pair was the over-processed drone set (see galleryShots) and is
+   * gone. The pair is now the ninety-second sequence house: same drone, same hover point, so the
+   * registration the wipe depends on is real. That house is no longer the home hero for the same
+   * reason, see heroBg. */
+  heroWarm: { src: "/img/seq-everyday.jpg",
+    alt: "A brick and cedar ranch west of Omaha at dusk, its roofline, eaves and garage band picked out in everyday warm white",
     subject: "The everyday setting. Pairs with heroScene, same house and same frame.", ratio: "16/9", priority: true },
-  heroScene: { src: "/img/g-pool-red.jpg",
-    alt: "The same Omaha home, pergola and pool deck with every run switched to red",
+  heroScene: { src: "/img/seq-gameday.jpg",
+    alt: "The same ranch from the same drone position a minute later, the whole elevation switched to red",
     subject: "Same frame as heroWarm, one color scene on.", ratio: "16/9", priority: true },
 
   /* THE HOME HERO IS NOT THE SAME HOUSE AS THE DRAG DEVICE ANY MORE.
@@ -115,8 +119,11 @@ export const images: Record<string, Slot> = {
    * page. seq-everyday is the ninety-second sequence house, and seq-red-green — the SAME house
    * from the SAME hover point — was the second tile in RecentWork. That tile is now
    * christmasRedGreenGables, a different house on the same scene. */
-  heroBg: { src: "/img/seq-everyday.jpg",
-    alt: "A brick and cedar ranch west of Omaha at dusk, its roofline, eaves and garage band picked out in everyday warm white",
+  /* 16 Dec 2026: seq-everyday moved into the drag pair above, so under the one rule this slot has
+   * (the hero must not be a property used elsewhere on the page) it hands over to home-porch-flag,
+   * a bright blue-hour front elevation that appears nowhere else on the home page. */
+  heroBg: { src: "/img/home-porch-flag.jpg",
+    alt: "A gray Omaha two-story at blue hour with warm downlights over the porch and a flag by the door",
     subject: "Wide front elevation, dusk, everyday warm white. Home hero only, and must not be a property used elsewhere on that page.", ratio: "16/9", priority: true },
 
   channelCloseUp: { src: "/img/detail-gable-miter.jpg",
@@ -443,12 +450,12 @@ export const images: Record<string, Slot> = {
  * photograph the rail lights the measured elevation instead, which is honest
  * about being a drawing. We never hue-rotate one photo to fake another color. */
 export const sceneImages: Record<string, Slot> = {
-  "Everyday Warm White": { src: "/img/scene-warm-white.jpg",
-    alt: "An Omaha home and pergola on everyday warm white at dusk", subject: "Base night shot, warm white.", ratio: "16/9" },
-  "Husker Red": { src: "/img/scene-husker-red.jpg",
-    alt: "An Omaha ranch home with its roofline in scarlet for a Nebraska game day", subject: "Same house, scarlet.", ratio: "16/9" },
-  "Halloween": { src: "/img/scene-halloween.jpg",
-    alt: "An Omaha home washed violet for Halloween with pumpkins on the steps", subject: "Same house, October scene.", ratio: "16/9" },
+  "Everyday Warm White": { src: "/img/seq-everyday.jpg",
+    alt: "A brick and cedar Omaha ranch on everyday warm white at dusk", subject: "Base shot, warm white.", ratio: "16/9" },
+  "Husker Red": { src: "/img/gameday-red-full.jpg",
+    alt: "An Omaha two-story washed scarlet across the whole elevation under a moon", subject: "Scarlet.", ratio: "3/4" },
+  "Halloween": { src: "/img/halloween-blue-orange.jpg",
+    alt: "An Omaha two-story with the lower elevation in violet and the upper gable in orange for Halloween", subject: "October scene.", ratio: "3/4" },
   "Christmas": { src: "/img/christmas-red-green-gables.jpg",
     alt: "Alternating red and green along every gable and eave of a brick Omaha home", subject: "Red/green, alternating.", ratio: "4/3" },
   "Fourth of July": { src: "/img/fourth-brick-ranch.jpg",
@@ -457,10 +464,10 @@ export const sceneImages: Record<string, Slot> = {
    * so this slot is empty until the crew shoots one, and the rail simply skips it. */
   "Birthday": { src: null,
     alt: "An Omaha roofline in pink and teal for a birthday", subject: "Pink/multi on a front elevation, shot on a phone, no filter.", ratio: "16/9" },
-  "Game Day": { src: "/img/scene-game-day.jpg",
-    alt: "An Omaha ranch home in red over white for game day", subject: "Same house, team colors.", ratio: "16/9" },
-  "St. Patrick's Day": { src: "/img/scene-green.jpg",
-    alt: "An Omaha ranch home with its roofline in green for St. Patrick's Day", subject: "Same house, green.", ratio: "16/9" },
+  "Game Day": { src: "/img/gameday-red-white-split.jpg",
+    alt: "An Omaha home with the garage gable in red and the second gable in blue and white for game day", subject: "Team colors.", ratio: "3/4" },
+  "St. Patrick's Day": { src: null,
+    alt: "An Omaha roofline in green for St. Patrick's Day", subject: "All green on a front elevation, shot on a phone, no filter.", ratio: "16/9" },
 };
 
 /* /gallery — real installs only, captioned by scene and city, never by address. */
@@ -485,10 +492,39 @@ export type GalleryShot = {
  * landscape, soffit-eaves, channel-detail, christmas-detail, roofline-detail, whole-home,
  * hero-warm-white, hero-game-day, scene-christmas, scene-fourth and scene-birthday. The grade
  * smeared every LED into a doubled halo, so the lights read like astigmatism, and the same house
- * turned up on page after page looking like fifteen different filtered photos. Every slot that
+ * turned up on page after page looking like fifteen different filtered photos.
+ *
+ * The same day the pool-deck set (g-pool-*, scene-warm-white, hardscape, patio-pergola,
+ * g-twilight-yard) and the ranch set with the skeleton (scene-halloween, scene-husker-red,
+ * scene-game-day, scene-green, g-ranch-blue, g-ranch-blue-white) went too: the same drone grade,
+ * grainy and washed out with halos at every run, one frame repeated in five colors. Every slot that
  * used one now uses a clean phone frame from the crew's library, and the files are deleted so
  * nothing can fall back to them. Do not re-add them. */
 export const galleryShots: GalleryShot[] = [
+  { src: "/img/halloween-blue-orange.jpg", ratio: "3/4", scene: "Halloween",
+    alt: "An Omaha two-story with the lower elevation in violet and the upper gable in orange for Halloween",
+    caption: "October scene for the month, then back to warm white on its own." },
+  { src: "/img/gameday-red-white-split.jpg", ratio: "3/4", scene: "Team colors",
+    alt: "An Omaha home with the garage gable in red and the second gable in blue and white for game day",
+    caption: "Any two colors can be saved as their own scene and scheduled to kickoff." },
+  { src: "/img/winter-gradient-snow.jpg", ratio: "4/3", scene: "One gradient, one run",
+    alt: "An Omaha ranch in snow with the roofline running through a gradient of colors under a moon",
+    caption: "The whole roofline on one scene, running through a gradient. February, and nobody went outside." },
+  { src: "/img/christmas-green-red.jpg", ratio: "3/4", scene: "All green",
+    alt: "An Omaha two-story with the main elevation in green and the upper gable in red",
+    caption: "The main elevation on one color, the upper gable held apart as its own zone." },
+  { src: "/img/patio-rear-colour.jpg", ratio: "4/3", scene: "Teal, back of the house",
+    alt: "The back of an Omaha home at dusk with the roofline in teal and the patio furniture below washed violet",
+    caption: "Color in the back garden, where it actually gets used." },
+  { src: "/img/scene-amber-cyan.jpg", ratio: "4/3", scene: "Amber over cyan",
+    alt: "A brick Omaha home with the gable run in amber and the lower run in cyan",
+    caption: "Two colors that should clash and do not, because they sit on separate zones." },
+  { src: "/img/patio-covered-warm.jpg", ratio: "4/3", scene: "Covered patio",
+    alt: "A covered patio at an Omaha home at night, a warm white run along the underside of the beam over a dining table and seating",
+    caption: "The same channel run along the underside of a patio beam, warm over the table." },
+  { src: "/img/home-stucco-stone.jpg", ratio: "4/3", scene: "Warm white, stucco and stone",
+    alt: "A stucco and stone Omaha two-story lit warm along the rooflines with a green uplight in the bed below",
+    caption: "Warm along every roofline and one colored uplight in the bed below. Restraint." },
   { src: "/img/christmas-red-green-gables.jpg", ratio: "4/3", scene: "Christmas",
     alt: "Alternating red and green along every gable and eave of a brick Omaha home",
     caption: "Close enough to count the points. Alternating red and green, scheduled Thanksgiving to New Year." },
@@ -513,45 +549,6 @@ export const galleryShots: GalleryShot[] = [
   { src: "/img/detail-arch-night.jpg", ratio: "16/9", scene: "Following the geometry",
     alt: "A stucco turret after dark, one continuous warm run following every facet of the octagon",
     caption: "The run turns to follow every facet rather than stopping at the first corner." },
-  { src: "/img/scene-husker-red.jpg", ratio: "16/9", scene: "Scarlet",
-    alt: "An Omaha ranch home in scarlet",
-    caption: "Scheduled to kickoff, then back to warm white on its own." },
-  { src: "/img/scene-green.jpg", ratio: "16/9", scene: "Green",
-    alt: "An Omaha ranch home with its roofline in green",
-    caption: "One color across roofline and soffit, landscape lights left warm." },
-  { src: "/img/g-ranch-blue.jpg", ratio: "16/9", scene: "Ranch elevation",
-    alt: "An Omaha ranch home in blue with a lit rock garden",
-    caption: "A long ranch elevation. Brightness dialed down so the color stays clean." },
-  { src: "/img/scene-halloween.jpg", ratio: "16/9", scene: "Halloween",
-    alt: "An Omaha home washed violet for Halloween",
-    caption: "October scene, pumpkins included. Ran for the month, unattended." },
-  { src: "/img/patio-pergola.jpg", ratio: "16/9", scene: "Pergola and pool deck",
-    alt: "A lit pergola, pool deck and fire bowls at an Omaha home at dusk",
-    caption: "The same channel run along a pergola fascia. Omaha, Nebraska." },
-  { src: "/img/g-pool-red.jpg", ratio: "16/9", scene: "Full red",
-    alt: "An Omaha home and pool deck lit red at dusk",
-    caption: "House, pergola and pool deck on one scene, one schedule." },
-  { src: "/img/g-pool-green.jpg", ratio: "16/9", scene: "Full green",
-    alt: "An Omaha home and pool deck lit green at dusk",
-    caption: "Same property, same evening, a different saved scene." },
-  { src: "/img/g-pool-pink.jpg", ratio: "16/9", scene: "Pink",
-    alt: "An Omaha home and pool deck lit pink at dusk",
-    caption: "Color is per zone, so the house and the pergola can differ." },
-  { src: "/img/g-ranch-blue-white.jpg", ratio: "16/9", scene: "The long ranch line",
-    alt: "A long Omaha ranch elevation lit blue and white with landscape uplighting",
-    caption: "A low ranch roofline is the hardest to light well, because the run has to hold a straight line for its whole length." },
-  { src: "/img/g-pool-blue.jpg", ratio: "16/9", scene: "Whole property, one tap",
-    alt: "An Omaha home, pergola and pool deck lit blue at dusk",
-    caption: "House, pergola and hardscape all switched together." },
-  { src: "/img/scene-game-day.jpg", ratio: "16/9", scene: "Team colors",
-    alt: "An Omaha ranch home with its roofline in red over white for game day",
-    caption: "Red over white. Any two colors can be saved as their own scene." },
-  { src: "/img/scene-warm-white.jpg", ratio: "16/9", scene: "Warm white, whole property",
-    alt: "An Omaha home, pergola and pool deck on warm white at dusk",
-    caption: "House, pergola and hardscape on the everyday setting." },
-  { src: "/img/g-twilight-yard.jpg", ratio: "16/9", scene: "Dusk, lights coming up",
-    alt: "An Omaha home at twilight with its lighting just switched on",
-    caption: "Dusk trigger. The system comes up on its own as the light drops." },
 
   /* ── ADDED WITH THE SECOND ARCHIVE ──
    * The everyday-warm-white group on /gallery held exactly one photograph, and the group's own

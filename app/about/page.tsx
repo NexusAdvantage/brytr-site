@@ -100,8 +100,8 @@ export default function About() {
       <Jsonld data={breadcrumb(trail)} />
 
       <PageHero
-        photo="/img/g-ranch-blue-white.jpg"
-        photoAlt="A single-story Omaha home in October with the roofline, front beds, rock steps and walk all lit, the entry gable set to blue"
+        photo="/img/install-day-pavilion.jpg"
+        photoAlt="A ladder against a poolside pavilion at an Omaha home at dusk, the run being fixed along the beam"
         objectPosition="50% 42%"
         h1="Built by the people who show up on the roof."
         lede="Brytr exists because every permanent lighting quote in this metro came from somebody selling exactly one brand and calling it the only good option. We carry two, and the same people take a job from the measure to the handover."

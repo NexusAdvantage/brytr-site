@@ -93,7 +93,7 @@ const groups: { h: string; note: string; lede: string; srcs: string[] }[] = [
       "The setting nobody pictures before the consultation, and the one that sells it: warm white on a schedule, most nights of the year.",
     srcs: [
       "/img/seq-everyday.jpg",
-      "/img/scene-warm-white.jpg",
+      "/img/home-stucco-stone.jpg",
       "/img/home-prairie-twilight.jpg",
       "/img/home-shake-brick.jpg",
       "/img/home-craftsman-porch.jpg",
@@ -121,11 +121,10 @@ const groups: { h: string; note: string; lede: string; srcs: string[] }[] = [
        christmas-brick-two-storey, a sharp 2000px phone frame. */
     srcs: [
       "/img/christmas-brick-two-storey.jpg",
-      "/img/scene-halloween.jpg",
+      "/img/halloween-blue-orange.jpg",
       "/img/christmas-red-green-gables.jpg",
       "/img/fourth-brick-ranch.jpg",
-      "/img/scene-husker-red.jpg",
-      "/img/scene-game-day.jpg",
+      "/img/gameday-red-white-split.jpg",
       "/img/gameday-red-blue-gables.jpg",
       "/img/halloween-orange-purple.jpg",
     ],
@@ -134,16 +133,12 @@ const groups: { h: string; note: string; lede: string; srcs: string[] }[] = [
     h: "The whole elevation in the same color",
     note: "The whole property, one tap",
     lede:
-      "The largest group here, which is the answer to anybody who thinks this is a Christmas product.",
+      "Every zone on one scene, which is the answer to anybody who thinks this is a Christmas product.",
     srcs: [
-      "/img/g-pool-red.jpg",
-      "/img/g-pool-green.jpg",
-      "/img/g-pool-pink.jpg",
-      "/img/g-pool-blue.jpg",
-      "/img/scene-green.jpg",
-      "/img/g-ranch-blue.jpg",
+      "/img/winter-gradient-snow.jpg",
       "/img/gameday-red-full.jpg",
-      "/img/g-twilight-yard.jpg",
+      "/img/christmas-green-red.jpg",
+      "/img/patio-rear-colour.jpg",
     ],
   },
   {
@@ -153,7 +148,7 @@ const groups: { h: string; note: string; lede: string; srcs: string[] }[] = [
       "Gables in color, eaves left white, landscape left warm. Where most people land after a month of playing with it.",
     srcs: [
       "/img/scene-warm-blue-band.jpg",
-      "/img/g-ranch-blue-white.jpg",
+      "/img/scene-amber-cyan.jpg",
       "/img/scene-red-blue-halves.jpg",
       "/img/scene-white-red-entry.jpg",
     ],
@@ -163,7 +158,7 @@ const groups: { h: string; note: string; lede: string; srcs: string[] }[] = [
     note: "The channel, and the structures",
     lede:
       "Nobody in this trade photographs the hardware, which is why it is worth photographing.",
-    srcs: ["/img/patio-pergola.jpg", "/img/detail-gable-miter.jpg", "/img/detail-arch-night.jpg"],
+    srcs: ["/img/patio-covered-warm.jpg", "/img/detail-gable-miter.jpg", "/img/detail-arch-night.jpg"],
   },
 ];
 
@@ -175,8 +170,8 @@ export default function Gallery() {
       <Jsonld data={breadcrumb(trail)} />
 
       <PageHero
-        photo="/img/scene-game-day.jpg"
-        photoAlt="An Omaha ranch home with its roofline in red over white for game day"
+        photo="/img/seq-red-green.jpg"
+        photoAlt="A brick and cedar Omaha ranch with the roofline alternating red and green"
         objectPosition="50% 48%"
         /* WAS "The same fixture, every way we have shot it." The client's punch list against it is
           * "Doesn't make sense", and he is right - it is a sentence about our photography, on a

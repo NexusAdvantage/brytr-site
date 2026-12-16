@@ -125,8 +125,8 @@ export const serviceDetail: Record<string, ServiceDetail> = {
     alsoSee: ["permanent-roofline-lighting", "landscape-lighting", "patio-pergola-bistro-lighting", "holiday-seasonal-scenes"],
     /* Was hero-warm-white.jpg captioned "warm white, dimmed" — see the note on heroWarm in
      * content/images.ts. scene-warm-white.jpg is the one frame that actually shows it. */
-    proofShot: "/img/scene-warm-white.jpg",
-    proofCaption: "The everyday setting on a west Omaha install: house, pergola and hardscape all on it, scheduled to dusk.",
+    proofShot: "/img/seq-everyday.jpg",
+    proofCaption: "The everyday setting on a west Omaha install: roofline, eaves and the band over the garage, scheduled to dusk.",
   },
 
   "permanent-christmas-lights": {
@@ -249,8 +249,8 @@ export const serviceDetail: Record<string, ServiceDetail> = {
       ["Sealed in the stone", "Cable routed behind the course and sealed, so nothing is exposed to a mower or a shovel."],
     ],
     alsoSee: ["landscape-lighting", "patio-pergola-bistro-lighting", "permanent-outdoor-lighting", "soffit-lighting"],
-    proofShot: "/img/hardscape.jpg",
-    proofCaption: "Under-cap wash on limestone at an Omaha pool deck, with the fire bowl lit behind it.",
+    proofShot: "/img/hardscape-seatwall.jpg",
+    proofCaption: "Lit caps along a stone seat wall, with the covered porch behind it on its own color.",
   },
 
   "landscape-lighting": {
@@ -306,8 +306,8 @@ export const serviceDetail: Record<string, ServiceDetail> = {
       ["One app", "The patio and the roofline answer to the same tap, so the whole property switches together."],
     ],
     alsoSee: ["hardscape-lighting", "landscape-lighting", "permanent-outdoor-lighting", "holiday-seasonal-scenes"],
-    proofShot: "/img/patio-pergola.jpg",
-    proofCaption: "A pergola fascia run over an Omaha pool deck at dusk.",
+    proofShot: "/img/patio-covered-warm.jpg",
+    proofCaption: "A warm run along the underside of a covered patio beam at an Omaha home.",
   },
 
   "holiday-seasonal-scenes": {
