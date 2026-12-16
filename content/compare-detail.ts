@@ -26,31 +26,31 @@ export type CompareDetail = {
 
 export const compareDetail: Record<string, CompareDetail> = {
   "haven-vs-jellyfish-lighting": {
-    photo: "/img/roofline-detail.jpg",
-    photoAlt: "Brytr channel lighting following the gable and eave lines of an Omaha home",
+    photo: "/img/home-brick-gables-gold.jpg",
+    photoAlt: "A brick Omaha home with several gables all lit warm, the entry glowing behind the glass",
     objectPosition: "50% 52%",
     alsoSee: ["haven-vs-gemstone-lights", "jellyfish-vs-gemstone-lights"],
   },
 
   "haven-vs-gemstone-lights": {
-    photo: "/img/g-gable-detail.jpg",
-    photoAlt: "Close view of the lit channel following two gable edges on an Omaha home",
+    photo: "/img/scene-amber-cyan.jpg",
+    photoAlt: "A brick Omaha home with the gable run in amber and the lower run in cyan",
     objectPosition: "50% 45%",
     alsoSee: ["jellyfish-vs-gemstone-lights", "haven-vs-trimlight"],
   },
 
   "haven-vs-trimlight": {
-    photo: "/img/christmas-detail.jpg",
+    photo: "/img/christmas-brick-two-storey.jpg",
     photoAlt:
-      "Permanent Christmas lights alternating red and green bulbs along every roofline of an Omaha home",
+      "A large brick Omaha two-story in alternating red and green with uplights on the planting beds",
     objectPosition: "50% 50%",
     alsoSee: ["haven-vs-gemstone-lights", "haven-vs-everlights"],
   },
 
   "haven-vs-oelo": {
-    photo: "/img/channel-detail.jpg",
+    photo: "/img/home-wide-ranch.jpg",
     photoAlt:
-      "Close view of a Brytr channel tucked into the fascia of an Omaha home, individual warm white LEDs visible along every gable and eave",
+      "A wide low Omaha ranch at night with warm white holding a straight line the full length of the roof",
     objectPosition: "50% 55%",
     alsoSee: ["haven-vs-gemstone-lights", "haven-vs-minleon-rainmin"],
   },

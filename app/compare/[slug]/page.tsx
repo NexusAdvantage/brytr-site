@@ -94,7 +94,7 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
         /* spec variant: the verdict goes in the right column, at size, because the verdict
          * IS the answer to the H1 and burying it under a table is the standard mistake on
          * pages like this. */
-        photo={d?.photo ?? "/img/channel-detail.jpg"}
+        photo={d?.photo ?? "/img/home-wide-ranch.jpg"}
         photoAlt={d?.photoAlt ?? "A finished Brytr install in the Omaha metro at night"}
         objectPosition={d?.objectPosition ?? "50% 50%"}
         h1={c.h1}

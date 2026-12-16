@@ -106,9 +106,9 @@ export default function ServicesHub() {
       <Jsonld data={breadcrumb(trail)} />
 
       <PageHero
-        photo="/img/whole-home.jpg"
-        photoAlt="A two-story Omaha home with its roofline, gables and front trees lit at night"
-        objectPosition="50% 62%"
+        photo="/img/landscape-tree-beds.jpg"
+        photoAlt="A wide Omaha ranch at blue hour, warm white along the roofline and uplights through a bare tree and the planting beds"
+        objectPosition="50% 55%"
         h1="Everything worth lighting on an Omaha property."
         lede="Roofline, soffit, beds, trees, walls, pergolas and storefronts: all of it on one channel, one controller and one app, so what you install first does not limit what you add later."
         trail={trail}

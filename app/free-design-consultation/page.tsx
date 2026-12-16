@@ -77,9 +77,9 @@ export default function Consult() {
       <Jsonld data={breadcrumb(trail)} />
 
       <PageHero
-        photo="/img/hero-warm-white.jpg"
-        photoAlt="An Omaha two-story with every roofline run on the same soft pink, and the front walk and beds lit as well as the roofline"
-        objectPosition="22% 62%"
+        photo="/img/home-prairie-twilight.jpg"
+        photoAlt="A stucco and stone prairie-style Omaha home at twilight with warm white under the eaves"
+        objectPosition="50% 55%"
         /* WAS "An hour on your property, and you keep the drawing." There is no drawing. What you
           * actually leave with is a written number, so that is what the headline says. */
         h1="An hour on your property, and a written quote."

@@ -101,7 +101,7 @@ export default async function SystemPage({ params }: { params: Promise<{ slug: s
         * this one is the same specification at full width with its sources printed. The card
         * was the sheet, abbreviated, four inches above the sheet. */}
       <PageHero
-        photo={d?.photo ?? "/img/channel-detail.jpg"}
+        photo={d?.photo ?? "/img/home-wide-ranch.jpg"}
         photoAlt={d?.photoAlt ?? `${s.name} on a finished Brytr install in the Omaha metro`}
         objectPosition={d?.objectPosition ?? "50% 50%"}
         h1={s.h1}

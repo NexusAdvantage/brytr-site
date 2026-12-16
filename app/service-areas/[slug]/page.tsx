@@ -118,7 +118,7 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
       <Jsonld data={faqSchema(faqs)} />
 
       <PageHero
-        photo={pic?.photo ?? "/img/whole-home.jpg"}
+        photo={pic?.photo ?? "/img/landscape-tree-beds.jpg"}
         photoAlt={pic?.photoAlt ?? "A finished Brytr install in the Omaha metro at night"}
         objectPosition={pic?.objectPosition ?? "50% 55%"}
         h1={`Permanent outdoor lighting in ${c.name}.`}

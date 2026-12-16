@@ -348,7 +348,7 @@ function ScenesFigure() {
   return (
     <Frame
       label="The library, photographed"
-      caption="Eight of the scenes on this list are the same two Omaha houses on different nights. Nothing here is a render and nothing was recolored."
+      caption="Real Omaha installs, one saved scene each. Nothing here is a render and nothing was recolored."
     >
       <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {shots.map(([name, slot]) => (

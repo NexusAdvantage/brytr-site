@@ -127,9 +127,9 @@ export default function Reviews() {
       />
 
       <PageHero
-        photo="/img/g-moonrise.jpg"
-        photoAlt="An Omaha home under a full moon with its roofline and gables lit, blue with the gables in warm white"
-        objectPosition="50% 48%"
+        photo="/img/home-ranch-bluehour.jpg"
+        photoAlt="A long Omaha ranch at blue hour behind a bare tree, warm white along the whole roofline"
+        objectPosition="50% 55%"
         h1="What Omaha homeowners say after the crew leaves."
         lede="We would rather send you to the profile than retype our own reviews, so this page does both: the ones we quote in full, and what all of them keep coming back to."
         trail={trail}

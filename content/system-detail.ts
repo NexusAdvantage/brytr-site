@@ -29,8 +29,8 @@ export type SystemDetail = {
 
 export const systemDetail: Record<string, SystemDetail> = {
   "haven-evolution": {
-    photo: "/img/hero-game-day.jpg",
-    photoAlt: "An Omaha home with its Brytr lighting switched to red and blue game day colors",
+    photo: "/img/gameday-red-blue-gables.jpg",
+    photoAlt: "A brick Omaha two-story with one gable in red, another in blue and white along the eaves",
     objectPosition: "50% 52%",
     position:
       "Haven's roofline product. This page is the manufacturer's hardware rather than the job we build with it.",
@@ -42,10 +42,8 @@ export const systemDetail: Record<string, SystemDetail> = {
   },
 
   "haven-q-series": {
-    /* Shared with /services/soffit-lighting on purpose: it is the same fixture under the
-     * same overhang, and there is one photograph of it. */
-    photo: "/img/soffit-eaves.jpg",
-    photoAlt: "Soffit and eave lighting on an Omaha home, gables in color and eaves left white",
+    photo: "/img/home-porch-flag.jpg",
+    photoAlt: "A gray Omaha two-story at blue hour with warm downlights over the porch and a flag by the door",
     objectPosition: "50% 55%",
     position: "An add-on rather than an alternative. It goes on with the roofline run and shares the app.",
     notFor: {
@@ -56,9 +54,8 @@ export const systemDetail: Record<string, SystemDetail> = {
   },
 
   "haven-9-series-landscape-lights": {
-    /* Shared with /services/landscape-lighting: same fixtures, same night. */
-    photo: "/img/landscape.jpg",
-    photoAlt: "Landscape lighting and tree uplighting at an Omaha home after dark",
+    photo: "/img/landscape-tree-beds.jpg",
+    photoAlt: "A wide Omaha ranch at blue hour, warm white along the roofline and uplights through a bare tree and the planting beds",
     objectPosition: "50% 50%",
     position: "The ground-level add-on. Same controller and same app as the roofline above it.",
     notFor: {
@@ -95,8 +92,8 @@ export const systemDetail: Record<string, SystemDetail> = {
   },
 
   "app-and-controls": {
-    photo: "/img/scene-fourth.jpg",
-    photoAlt: "An Omaha home in red, white and blue for the Fourth of July",
+    photo: "/img/gameday-ranch-wide.jpg",
+    photoAlt: "A long Omaha ranch at dusk in red, white and blue along a curved drive",
     objectPosition: "50% 50%",
     position:
       "The layer customers actually touch. Not a system you buy separately, but how every system above is operated.",

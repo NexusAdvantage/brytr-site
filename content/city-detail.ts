@@ -22,15 +22,15 @@ export type CityPhoto = { photo: string; photoAlt: string; objectPosition?: stri
 export const cityPhotos: Record<string, CityPhoto> = {
   /* metro */
   omaha: {
-    photo: "/img/whole-home.jpg",
+    photo: "/img/landscape-tree-beds.jpg",
     photoAlt:
-      "Whole-home permanent outdoor lighting on an Omaha house at night, roofline and landscape lit together",
-    objectPosition: "50% 58%",
+      "A wide Omaha ranch at blue hour, warm white along the roofline and uplights through a bare tree and the planting beds",
+    objectPosition: "50% 55%",
   },
   elkhorn: {
-    photo: "/img/g-blue-elevation.jpg",
-    photoAlt: "An Omaha home with its whole front elevation in blue",
-    objectPosition: "50% 52%",
+    photo: "/img/gameday-red-blue-gables.jpg",
+    photoAlt: "A brick Omaha two-story with one gable in red, another in blue and white along the eaves",
+    objectPosition: "50% 50%",
   },
   millard: {
     photo: "/img/g-ranch-blue.jpg",
@@ -38,18 +38,18 @@ export const cityPhotos: Record<string, CityPhoto> = {
     objectPosition: "50% 48%",
   },
   papillion: {
-    photo: "/img/scene-christmas.jpg",
-    photoAlt: "An Omaha roofline alternating red and green for Christmas",
+    photo: "/img/christmas-brick-two-storey.jpg",
+    photoAlt: "A large brick Omaha two-story in alternating red and green with uplights on the planting beds",
     objectPosition: "50% 50%",
   },
   "la-vista": {
-    photo: "/img/scene-birthday.jpg",
-    photoAlt: "An Omaha roofline in pink and teal for a birthday",
+    photo: "/img/home-brick-gables-gold.jpg",
+    photoAlt: "A brick Omaha home with several gables all lit warm, the entry glowing behind the glass",
     objectPosition: "50% 50%",
   },
   bellevue: {
-    photo: "/img/g-blue-white.jpg",
-    photoAlt: "An Omaha home in blue and white with landscape uplighting",
+    photo: "/img/home-porch-flag.jpg",
+    photoAlt: "A gray Omaha two-story at blue hour with warm downlights over the porch and a flag by the door",
     objectPosition: "50% 50%",
   },
   gretna: {
@@ -58,10 +58,10 @@ export const cityPhotos: Record<string, CityPhoto> = {
     objectPosition: "50% 50%",
   },
   bennington: {
-    photo: "/img/g-moonrise.jpg",
+    photo: "/img/home-ranch-bluehour.jpg",
     photoAlt:
-      "An Omaha home lit blue and white under a rising moon, with an uplit tree in the front yard",
-    objectPosition: "50% 48%",
+      "A long Omaha ranch at blue hour behind a bare tree, warm white along the whole roofline",
+    objectPosition: "50% 55%",
   },
   waterloo: {
     photo: "/img/g-twilight-yard.jpg",
@@ -89,9 +89,9 @@ export const cityPhotos: Record<string, CityPhoto> = {
 
   /* outstate */
   lincoln: {
-    photo: "/img/hero-warm-white.jpg",
-    photoAlt: "An Omaha home with every Brytr roofline run set to the same soft pink",
-    objectPosition: "50% 60%",
+    photo: "/img/home-wide-ranch.jpg",
+    photoAlt: "A wide low Omaha ranch at night with warm white holding a straight line the full length of the roof",
+    objectPosition: "50% 55%",
   },
   fremont: {
     photo: "/img/scene-husker-red.jpg",
@@ -105,8 +105,8 @@ export const cityPhotos: Record<string, CityPhoto> = {
     objectPosition: "50% 45%",
   },
   norfolk: {
-    photo: "/img/scene-fourth.jpg",
-    photoAlt: "An Omaha home in red, white and blue for the Fourth of July",
+    photo: "/img/gameday-ranch-wide.jpg",
+    photoAlt: "A long Omaha ranch at dusk in red, white and blue along a curved drive",
     objectPosition: "50% 50%",
   },
   columbus: {

@@ -116,15 +116,17 @@ const groups: { h: string; note: string; lede: string; srcs: string[] }[] = [
        the same 16/9 so the section rhythm is unchanged, and reads as an occasion instantly.
        christmas-detail keeps its place in the grid, where it renders at about 380px and its
        softness does not show. */
+    /* 16 Dec 2026: scene-fourth, christmas-detail, scene-birthday and hero-game-day were the
+       glow-filtered set and are gone (see the note at galleryShots). The lead is now
+       christmas-brick-two-storey, a sharp 2000px phone frame. */
     srcs: [
-      "/img/scene-fourth.jpg",
+      "/img/christmas-brick-two-storey.jpg",
       "/img/scene-halloween.jpg",
-      "/img/christmas-detail.jpg",
-      "/img/scene-birthday.jpg",
+      "/img/christmas-red-green-gables.jpg",
+      "/img/fourth-brick-ranch.jpg",
       "/img/scene-husker-red.jpg",
       "/img/scene-game-day.jpg",
-      "/img/hero-game-day.jpg",
-      "/img/christmas-brick-two-storey.jpg",
+      "/img/gameday-red-blue-gables.jpg",
       "/img/halloween-orange-purple.jpg",
     ],
   },
@@ -134,14 +136,13 @@ const groups: { h: string; note: string; lede: string; srcs: string[] }[] = [
     lede:
       "The largest group here, which is the answer to anybody who thinks this is a Christmas product.",
     srcs: [
-      "/img/g-blue-elevation.jpg",
       "/img/g-pool-red.jpg",
       "/img/g-pool-green.jpg",
       "/img/g-pool-pink.jpg",
       "/img/g-pool-blue.jpg",
       "/img/scene-green.jpg",
       "/img/g-ranch-blue.jpg",
-      "/img/hero-warm-white.jpg",
+      "/img/gameday-red-full.jpg",
       "/img/g-twilight-yard.jpg",
     ],
   },
@@ -150,16 +151,19 @@ const groups: { h: string; note: string; lede: string; srcs: string[] }[] = [
     note: "The look most people land on",
     lede:
       "Gables in color, eaves left white, landscape left warm. Where most people land after a month of playing with it.",
-    srcs: ["/img/g-blue-white.jpg", "/img/g-ranch-blue-white.jpg", "/img/g-moonrise.jpg"],
+    srcs: [
+      "/img/scene-warm-blue-band.jpg",
+      "/img/g-ranch-blue-white.jpg",
+      "/img/scene-red-blue-halves.jpg",
+      "/img/scene-white-red-entry.jpg",
+    ],
   },
   {
     h: "Close up, and off the house",
     note: "The channel, and the structures",
     lede:
       "Nobody in this trade photographs the hardware, which is why it is worth photographing.",
-    /* Same swap, same reason. g-gable-detail.jpg measures 36.6 and was leading full width;
-       patio-pergola.jpg is 94.6 at the same 16/9. Both stay in the group. */
-    srcs: ["/img/patio-pergola.jpg", "/img/g-gable-detail.jpg", "/img/detail-gable-miter.jpg"],
+    srcs: ["/img/patio-pergola.jpg", "/img/detail-gable-miter.jpg", "/img/detail-arch-night.jpg"],
   },
 ];
 

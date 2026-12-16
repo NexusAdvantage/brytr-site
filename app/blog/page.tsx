@@ -54,7 +54,7 @@ export default function BlogHub() {
       <Jsonld data={breadcrumb(trail)} />
 
       <PageHero
-        photo={featPic?.photo ?? "/img/christmas-detail.jpg"}
+        photo={featPic?.photo ?? "/img/christmas-brick-two-storey.jpg"}
         photoAlt={featPic?.photoAlt ?? "A finished Brytr install in the Omaha metro at night"}
         objectPosition="50% 48%"
         h1="Answers before you buy, including the ones that do not flatter us."

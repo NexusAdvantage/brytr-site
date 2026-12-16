@@ -189,9 +189,9 @@ export default function SystemsHub() {
       <Jsonld data={breadcrumb(trail)} />
 
       <PageHero
-        photo="/img/channel-detail.jpg"
-        photoAlt="Close view of a Brytr channel tucked into the fascia of an Omaha home, individual warm white LEDs visible along every gable and eave"
-        objectPosition="50% 55%"
+        photo="/img/home-brick-gables-gold.jpg"
+        photoAlt="A brick Omaha home with several gables all lit warm, the entry glowing behind the glass"
+        objectPosition="50% 50%"
         h1="The lines we install, and what each is for."
         lede="We install two roofline systems, Jellyfish and Haven. Haven also makes soffit, landscape and bistro fixtures that run on the same app, so a whole property can answer to one controller."
         trail={trail}

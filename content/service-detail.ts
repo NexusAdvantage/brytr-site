@@ -154,8 +154,8 @@ export const serviceDetail: Record<string, ServiceDetail> = {
       ["No storage", "No boxes, no clips, no ladder in December, no gutter damage in January."],
     ],
     alsoSee: ["holiday-seasonal-scenes", "permanent-roofline-lighting", "gameday-lighting", "permanent-outdoor-lighting"],
-    proofShot: "/img/christmas-detail.jpg",
-    proofCaption: "Close enough to count the pixels: every other diode red, the rest green.",
+    proofShot: "/img/christmas-red-green-gables.jpg",
+    proofCaption: "Close enough to count the points: red and green alternating along every gable.",
   },
 
   "permanent-roofline-lighting": {
@@ -193,7 +193,7 @@ export const serviceDetail: Record<string, ServiceDetail> = {
       ["Capped terminations", "Every end cap and joint closed and sealed, which is where water finds its way into a run."],
     ],
     alsoSee: ["soffit-lighting", "permanent-outdoor-lighting", "permanent-christmas-lights", "landscape-lighting"],
-    proofShot: "/img/roofline-detail.jpg",
+    proofShot: "/img/detail-gable-miter.jpg",
     proofCaption: "The run following the gable and turning the corner without a break.",
   },
 
@@ -221,8 +221,8 @@ export const serviceDetail: Record<string, ServiceDetail> = {
       ["Trim finished", "Cut lines closed and sealed, so the underside looks factory."],
     ],
     alsoSee: ["permanent-roofline-lighting", "permanent-outdoor-lighting", "hardscape-lighting", "landscape-lighting"],
-    proofShot: "/img/soffit-eaves.jpg",
-    proofCaption: "Soffit and eave runs on one Omaha elevation: gables in color, eaves left white.",
+    proofShot: "/img/home-shake-brick.jpg",
+    proofCaption: "Downlights under every eave and gable, tucked up out of the sightline.",
   },
 
   "hardscape-lighting": {
@@ -277,7 +277,7 @@ export const serviceDetail: Record<string, ServiceDetail> = {
       ["Cable buried", "Low-voltage runs trenched and sleeved under anything that gets dug or mowed."],
     ],
     alsoSee: ["hardscape-lighting", "patio-pergola-bistro-lighting", "permanent-outdoor-lighting", "permanent-roofline-lighting"],
-    proofShot: "/img/landscape.jpg",
+    proofShot: "/img/landscape-tree-beds.jpg",
     proofCaption: "Tree uplighting and bed wash on an Omaha property after dark.",
   },
 

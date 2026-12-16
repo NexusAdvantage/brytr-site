@@ -29,12 +29,12 @@ const MAP: Record<string, Wide> = {
     alt: "A ladder against a poolside pavilion at an Omaha home at dusk, the run being fixed along the beam",
   },
   "/img/detail-gable-miter.jpg": {
-    src: "/img/roofline-detail.jpg",
-    alt: "Red and blue runs meeting at the peaks of a brick and siding Omaha home, each turn holding a clean line",
+    src: "/img/home-brick-gables-gold.jpg",
+    alt: "A brick Omaha home with several gables all lit warm, the entry glowing behind the glass",
   },
   "/img/day-brick-gable.jpg": {
-    src: "/img/soffit-eaves.jpg",
-    alt: "A brick Omaha two-story with its gables in white and the eaves in blue, the run tight to the fascia",
+    src: "/img/home-porch-flag.jpg",
+    alt: "A gray Omaha two-story at blue hour with warm downlights over the porch and a flag by the door",
   },
   "/img/day-stone-gable.jpg": {
     src: "/img/home-prairie-twilight.jpg",
@@ -49,8 +49,8 @@ const MAP: Record<string, Wide> = {
     alt: "A large brick Omaha two-story in alternating red and green with uplights on the planting beds",
   },
   "/img/christmas-wreaths-nets.jpg": {
-    src: "/img/scene-christmas.jpg",
-    alt: "An Omaha roofline alternating red and green for Christmas",
+    src: "/img/christmas-brick-two-storey.jpg",
+    alt: "A large brick Omaha two-story in alternating red and green with uplights on the planting beds",
   },
   "/img/christmas-entry-shrubs.jpg": {
     src: "/img/seq-red-green.jpg",
@@ -61,8 +61,8 @@ const MAP: Record<string, Wide> = {
     alt: "An Omaha home washed violet for Halloween with pumpkins on the steps",
   },
   "/img/fourth-rake-lines.jpg": {
-    src: "/img/scene-fourth.jpg",
-    alt: "An Omaha home in red, white and blue for the Fourth of July",
+    src: "/img/gameday-ranch-wide.jpg",
+    alt: "A long Omaha ranch at dusk in red, white and blue along a curved drive",
   },
   "/img/gameday-red-full.jpg": {
     src: "/img/seq-gameday.jpg",

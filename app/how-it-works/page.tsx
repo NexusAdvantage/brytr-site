@@ -132,9 +132,9 @@ export default function HowItWorks() {
       <Jsonld data={breadcrumb(trail)} />
 
       <PageHero
-        photo="/img/g-gable-detail.jpg"
-        photoAlt="Close view of two Omaha gables with the channel following the rake line to the peak, one gable red and one blue"
-        objectPosition="50% 30%"
+        photo="/img/aerial-red-roofline.jpg"
+        photoAlt="An Omaha home photographed from above at night, the red runs tracing every ridge and valley of the roof"
+        objectPosition="50% 50%"
         /* WAS "All of it happens to your fascia board.", with a lede about "the eight inches
           * between your shingles and your gutter". The client's punch list: "Not sure what this
           * means." A headline that has to be decoded is not a headline. */
